@@ -10,5 +10,4 @@ python-dotenv
 google-genai
 reportlab
 pymupdf
-Pillow
 pytest
